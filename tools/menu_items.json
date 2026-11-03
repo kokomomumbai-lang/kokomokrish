@@ -7,8 +7,8 @@
 "diet": "veg"
 },
 {
-"name": "Blind Date Book",
-"price": "₹199",
+"name": "Mini Crochet Bouquet",
+"price": "₹339",
 "cat": "experiences",
 "best": false,
 "diet": "veg"
@@ -32,13 +32,6 @@
 "price": "₹249",
 "cat": "coffee",
 "best": true,
-"diet": "veg"
-},
-{
-"name": "Vanilla Cappuccino",
-"price": "₹269",
-"cat": "coffee",
-"best": false,
 "diet": "veg"
 },
 {
@@ -455,6 +448,13 @@
 "diet": "nonveg"
 },
 {
+"name": "English Breakfast Wrap",
+"price": "₹279",
+"cat": "breakfast",
+"best": false,
+"diet": "nonveg"
+},
+{
 "name": "Butter Garlic Sausages",
 "price": "₹249",
 "cat": "breakfast",
@@ -686,13 +686,6 @@
 "diet": "veg"
 },
 {
-"name": "Vada Pav Sliders",
-"price": "₹269",
-"cat": "bites-croissants",
-"best": false,
-"diet": "veg"
-},
-{
 "name": "Bruschetta",
 "price": "₹269",
 "cat": "bites-croissants",
@@ -833,7 +826,7 @@
 "diet": "egg"
 },
 {
-"name": "Honey Glazed Cinnamon Roll",
+"name": "Pistachio Cinnamon Roll",
 "price": "₹219",
 "cat": "desserts",
 "best": false,
@@ -899,13 +892,6 @@
 "name": "Nutella Pancakes",
 "price": "₹289",
 "cat": "desserts",
-"best": false,
-"diet": "veg"
-},
-{
-"name": "Crunchy Chilli Crisp",
-"price": "₹49",
-"cat": "addons",
 "best": false,
 "diet": "veg"
 }
