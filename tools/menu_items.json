@@ -182,20 +182,6 @@
 "diet": "veg"
 },
 {
-"name": "Cookie Latte",
-"price": "₹299",
-"cat": "coffee",
-"best": false,
-"diet": "veg"
-},
-{
-"name": "Iced Cookie Latte",
-"price": "₹299",
-"cat": "coffee",
-"best": false,
-"diet": "veg"
-},
-{
 "name": "Espresso Tonic",
 "price": "₹299",
 "cat": "coffee",
@@ -203,14 +189,14 @@
 "diet": "veg"
 },
 {
-"name": "Iced Velvet Vanilla Matcha",
+"name": "Elderflower Espresso Tonic",
 "price": "₹299",
-"cat": "matcha",
+"cat": "coffee",
 "best": false,
 "diet": "veg"
 },
 {
-"name": "Hot Velvet Vanilla Matcha",
+"name": "Iced Velvet Vanilla Matcha",
 "price": "₹299",
 "cat": "matcha",
 "best": false,
@@ -273,6 +259,13 @@
 "diet": "veg"
 },
 {
+"name": "Brown Butter Hot Chocolate",
+"price": "₹299",
+"cat": "frappe-cocoa",
+"best": false,
+"diet": "veg"
+},
+{
 "name": "Iced Chocolate",
 "price": "₹269",
 "cat": "frappe-cocoa",
@@ -322,15 +315,15 @@
 "diet": "veg"
 },
 {
-"name": "Masala Tea",
+"name": "Kashmiri Kahwa Tea",
 "price": "₹249",
 "cat": "drinks-teas",
 "best": false,
 "diet": "veg"
 },
 {
-"name": "Kashmiri Kahwa Tea",
-"price": "₹249",
+"name": "Golden Milk",
+"price": "₹299",
 "cat": "drinks-teas",
 "best": false,
 "diet": "veg"
@@ -352,6 +345,13 @@
 {
 "name": "Sparkling Yuzu Spritz",
 "price": "₹269",
+"cat": "drinks-teas",
+"best": false,
+"diet": "veg"
+},
+{
+"name": "Yuzu Elderflower Tonic",
+"price": "₹299",
 "cat": "drinks-teas",
 "best": false,
 "diet": "veg"
@@ -455,6 +455,13 @@
 "diet": "nonveg"
 },
 {
+"name": "Scrambled Egg & Cheese Wrap",
+"price": "₹229",
+"cat": "breakfast",
+"best": false,
+"diet": "egg"
+},
+{
 "name": "Butter Garlic Sausages",
 "price": "₹249",
 "cat": "breakfast",
@@ -514,20 +521,6 @@
 "name": "Chicken And Cheese Omelette",
 "price": "₹299",
 "cat": "breakfast",
-"best": false,
-"diet": "nonveg"
-},
-{
-"name": "Crispy Fried Chicken Wings",
-"price": "₹279",
-"cat": "bites-croissants",
-"best": false,
-"diet": "nonveg"
-},
-{
-"name": "Crispy Fried Hot Wings",
-"price": "₹279",
-"cat": "bites-croissants",
 "best": false,
 "diet": "nonveg"
 },
@@ -593,20 +586,6 @@
 "cat": "bites-croissants",
 "best": false,
 "diet": "veg"
-},
-{
-"name": "Cajun Spiced Chicken Wings",
-"price": "₹279",
-"cat": "bites-croissants",
-"best": false,
-"diet": "nonveg"
-},
-{
-"name": "Peri Peri Chicken Hummus & Pita",
-"price": "₹319",
-"cat": "bites-croissants",
-"best": false,
-"diet": "nonveg"
 },
 {
 "name": "Garlic Chicken Hummus & Pita",
@@ -693,22 +672,15 @@
 "diet": "veg"
 },
 {
-"name": "Basil Pesto Panini",
-"price": "₹329",
-"cat": "mains",
-"best": false,
-"diet": "veg"
-},
-{
-"name": "Smoked Chicken Sandwich",
-"price": "₹349",
-"cat": "mains",
+"name": "Hummus Chicken Bruschetta",
+"price": "₹299",
+"cat": "bites-croissants",
 "best": false,
 "diet": "nonveg"
 },
 {
-"name": "Spicy Cottage Cheese Sandwich",
-"price": "₹349",
+"name": "Basil Pesto Panini",
+"price": "₹329",
 "cat": "mains",
 "best": false,
 "diet": "veg"
@@ -721,8 +693,22 @@
 "diet": "nonveg"
 },
 {
-"name": "Grilled Veggie Sandwich",
-"price": "₹329",
+"name": "Chipotle Chicken & Hummus Wrap",
+"price": "₹269",
+"cat": "mains",
+"best": false,
+"diet": "nonveg"
+},
+{
+"name": "Sautéed Mushroom & Hummus Wrap",
+"price": "₹269",
+"cat": "mains",
+"best": false,
+"diet": "veg"
+},
+{
+"name": "Mediterranean Falafel & Hummus Wrap",
+"price": "₹269",
 "cat": "mains",
 "best": false,
 "diet": "veg"
@@ -877,6 +863,27 @@
 {
 "name": "Cinnamon Nutella Roll",
 "price": "₹269",
+"cat": "desserts",
+"best": false,
+"diet": "veg"
+},
+{
+"name": "Vegan Chocolate Chip Cookie",
+"price": "₹229",
+"cat": "desserts",
+"best": false,
+"diet": "veg"
+},
+{
+"name": "Miso Caramel Cookie",
+"price": "₹229",
+"cat": "desserts",
+"best": false,
+"diet": "veg"
+},
+{
+"name": "Blueberry Muffins",
+"price": "₹169",
 "cat": "desserts",
 "best": false,
 "diet": "veg"

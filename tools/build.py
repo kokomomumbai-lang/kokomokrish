@@ -40,7 +40,7 @@ menu_body = menu_sec[menu_sec.index("<!-- Menu Search Bar -->"):]
 while menu_body.count("</div>") > menu_body.count("<div"):            # drop the old .container close + the stray extra </div>
     menu_body = menu_body[:menu_body.rstrip().rindex("</div>")]
 assert menu_body.count("<div") == menu_body.count("</div>"), "menu block div imbalance"
-assert menu_body.count('class="menu-item-card"') == 128
+assert menu_body.count('class="menu-item-card"') == 129
 menu_body = menu_body.replace("Search signature brews, bites, or desserts...", "Search the menu: latte, pasta, cheesecake…")
 menu_body = menu_body.replace(" reveal-on-scroll", "")
 
