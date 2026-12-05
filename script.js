@@ -648,10 +648,10 @@ document.addEventListener('DOMContentLoaded', () => {
    Leave it empty and nothing renders: Instagram's embed.js is not loaded at all.
    ========================================================================== */
 const REELS = [
+    'https://www.instagram.com/reel/DgPbxktBMBa/',
+    'https://www.instagram.com/reel/DgFZcsQoOlT/',
     'https://www.instagram.com/reel/Dbf56sRsPC0/',
-    'https://www.instagram.com/reel/Da9ltREzLwm/',
-    'https://www.instagram.com/reel/C4Nb7zTIbFB/',
-]; // picked by Aparna, 19-Oct-2026
+]; // latest 3 reels, Director 05-Dec-2026 (was Aparna's 19-Oct pick: Dbf56sRsPC0, Da9ltREzLwm, C4Nb7zTIbFB)
 
 if (typeof document !== 'undefined') document.addEventListener('DOMContentLoaded', () => {
     const box = document.getElementById('reels');
