@@ -388,3 +388,13 @@ em.accent, .accent { font-family: var(--font-accent); font-style: italic; font-w
     .visit-map { min-height: 320px; }
     .ordered-list li { grid-template-columns: 40px 1fr auto; }
 }
+
+/* Dish photos next to menu items (05-Dec-2026): cards with data-photo get a square thumbnail on the left */
+.menu-item-card[data-photo] { display: grid; grid-template-columns: 76px 1fr; column-gap: 16px; align-items: start; }
+.menu-item-card[data-photo].hidden { display: none; }
+.menu-item-card[data-photo] > .menu-item-photo { grid-column: 1; grid-row: 1 / span 4; width: 76px; height: 76px; object-fit: cover; border-radius: 12px; background: #efede8; }
+.menu-item-card[data-photo] > :not(.menu-item-photo) { grid-column: 2; }
+@media (max-width: 768px) {
+    .menu-item-card[data-photo] { grid-template-columns: 64px 1fr; column-gap: 12px; }
+    .menu-item-card[data-photo] > .menu-item-photo { width: 64px; height: 64px; }
+}
