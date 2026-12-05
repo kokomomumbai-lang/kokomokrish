@@ -672,13 +672,6 @@
 "diet": "veg"
 },
 {
-"name": "Hummus Chicken Bruschetta",
-"price": "₹299",
-"cat": "bites-croissants",
-"best": false,
-"diet": "nonveg"
-},
-{
 "name": "Basil Pesto Panini",
 "price": "₹329",
 "cat": "mains",
