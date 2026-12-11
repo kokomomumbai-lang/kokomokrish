@@ -672,20 +672,6 @@
 "diet": "veg"
 },
 {
-"name": "Basil Pesto Panini",
-"price": "₹329",
-"cat": "mains",
-"best": false,
-"diet": "veg"
-},
-{
-"name": "Grilled Chicken Sandwich",
-"price": "₹349",
-"cat": "mains",
-"best": false,
-"diet": "nonveg"
-},
-{
 "name": "Chipotle Chicken & Hummus Wrap",
 "price": "₹269",
 "cat": "mains",
