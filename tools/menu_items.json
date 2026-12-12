@@ -609,6 +609,27 @@
 "diet": "nonveg"
 },
 {
+"name": "Crispy Fried Chicken Wings",
+"price": "₹279",
+"cat": "bites-croissants",
+"best": false,
+"diet": "nonveg"
+},
+{
+"name": "Crispy Fried Hot Wings",
+"price": "₹279",
+"cat": "bites-croissants",
+"best": false,
+"diet": "nonveg"
+},
+{
+"name": "Cajun Spiced Chicken Wings",
+"price": "₹279",
+"cat": "bites-croissants",
+"best": false,
+"diet": "nonveg"
+},
+{
 "name": "Butter Croissant",
 "price": "₹249",
 "cat": "bites-croissants",
