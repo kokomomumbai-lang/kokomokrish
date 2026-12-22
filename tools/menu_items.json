@@ -399,20 +399,6 @@
 "diet": "veg"
 },
 {
-"name": "Stress Reliever Tea",
-"price": "₹249",
-"cat": "drinks-teas",
-"best": false,
-"diet": "veg"
-},
-{
-"name": "Throat Rescue Tea",
-"price": "₹249",
-"cat": "drinks-teas",
-"best": false,
-"diet": "veg"
-},
-{
 "name": "Tropical Espresso Fizz",
 "price": "₹269",
 "cat": "drinks-teas",
