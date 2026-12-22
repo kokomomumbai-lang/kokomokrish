@@ -630,13 +630,6 @@
 "diet": "veg"
 },
 {
-"name": "Chocolate Croissant",
-"price": "₹279",
-"cat": "bites-croissants",
-"best": false,
-"diet": "veg"
-},
-{
 "name": "Chicken Ham & Cheese Croissant",
 "price": "₹369",
 "cat": "bites-croissants",
